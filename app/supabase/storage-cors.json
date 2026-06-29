@@ -1,0 +1,10 @@
+{
+  "_comment": "This file documents the CORS configuration to apply in the Supabase Dashboard under Storage > Settings. It is NOT automatically applied — you must configure it manually.",
+  "allowedOrigins": [
+    "https://ecoexplores.com",
+    "http://localhost:3000"
+  ],
+  "allowedMethods": ["GET", "POST", "PUT", "DELETE"],
+  "allowedHeaders": ["*"],
+  "maxAgeSeconds": 3600
+}

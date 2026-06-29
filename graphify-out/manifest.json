@@ -1,0 +1,270 @@
+{
+  "D:\\EcoExplores\\app\\next-env.d.ts": {
+    "mtime": 1778501465.1153564,
+    "hash": "3cf36e94213e85dc306ec5f3f3760ecc"
+  },
+  "D:\\EcoExplores\\app\\next.config.mjs": {
+    "mtime": 1778499921.4575963,
+    "hash": "0294873b066a5e5ca8880910e103a6bc"
+  },
+  "D:\\EcoExplores\\app\\postcss.config.js": {
+    "mtime": 1778499921.5101328,
+    "hash": "86e9e20e4c60281535291ad9a3b993f6"
+  },
+  "D:\\EcoExplores\\app\\tailwind.config.ts": {
+    "mtime": 1778499921.5902421,
+    "hash": "3e08e05eef95627d56a7cf194e325044"
+  },
+  "D:\\EcoExplores\\app\\test-insert.js": {
+    "mtime": 1778514019.1495554,
+    "hash": "ce4361b14d9ad2fc92f7e848c718c979"
+  },
+  "D:\\EcoExplores\\app\\app\\layout.tsx": {
+    "mtime": 1778507491.0112884,
+    "hash": "1bbb2cf56f562f161bd266fd9cf0aaff"
+  },
+  "D:\\EcoExplores\\app\\app\\page.tsx": {
+    "mtime": 1778508618.7332036,
+    "hash": "42d1dfe460247cae89051154619a41d9"
+  },
+  "D:\\EcoExplores\\app\\app\\sitemap.ts": {
+    "mtime": 1778501034.645271,
+    "hash": "0090eb232644c06205423fc8bea79cc1"
+  },
+  "D:\\EcoExplores\\app\\app\\about\\page.tsx": {
+    "mtime": 1778501033.828888,
+    "hash": "d22ed9e651bfcd464ce86251d871c98a"
+  },
+  "D:\\EcoExplores\\app\\app\\admin\\layout.tsx": {
+    "mtime": 1778501303.6124065,
+    "hash": "d2d0eb1f207610133b42d39db0cef682"
+  },
+  "D:\\EcoExplores\\app\\app\\admin\\page.tsx": {
+    "mtime": 1778501494.2605572,
+    "hash": "be21a99063e3b87bab0f05541302ab1a"
+  },
+  "D:\\EcoExplores\\app\\app\\admin\\contacts\\page.tsx": {
+    "mtime": 1778504779.8737671,
+    "hash": "30c501bb4458cb8cbbac625b89a855c6"
+  },
+  "D:\\EcoExplores\\app\\app\\admin\\media\\page.tsx": {
+    "mtime": 1778501304.2568796,
+    "hash": "0f492c1ec3869fae22a7a66cf71bfcc1"
+  },
+  "D:\\EcoExplores\\app\\app\\admin\\packages\\page.tsx": {
+    "mtime": 1778501304.0635407,
+    "hash": "ce38f162c2ebbd2756fed20ac83dab0b"
+  },
+  "D:\\EcoExplores\\app\\app\\admin\\quotes\\page.tsx": {
+    "mtime": 1778501303.866959,
+    "hash": "31a896650287e9023b7c614a83d6e88b"
+  },
+  "D:\\EcoExplores\\app\\app\\admin\\settings\\page.tsx": {
+    "mtime": 1778501304.432478,
+    "hash": "ea54a26e3d5df97138891c05a16f32ff"
+  },
+  "D:\\EcoExplores\\app\\app\\admin\\settings\\whatsapp\\page.tsx": {
+    "mtime": 1778501304.6013353,
+    "hash": "90390eb171aebce392c71e359bcc4ed6"
+  },
+  "D:\\EcoExplores\\app\\app\\admin\\team\\page.tsx": {
+    "mtime": 1778501304.7895353,
+    "hash": "9ba1a80e06123ccaff790e9c85156fb0"
+  },
+  "D:\\EcoExplores\\app\\app\\api\\_shared.ts": {
+    "mtime": 1778504724.2188556,
+    "hash": "b1a72400667726ba3ed286e2ba6ba5f3"
+  },
+  "D:\\EcoExplores\\app\\app\\api\\admin\\revalidate\\route.ts": {
+    "mtime": 1778501347.4695702,
+    "hash": "7ae1762d05ce3652416ce3dc98d6a003"
+  },
+  "D:\\EcoExplores\\app\\app\\api\\contacts\\route.ts": {
+    "mtime": 1778504725.9100485,
+    "hash": "0268afa0b7039b3fd0692a2e2effe071"
+  },
+  "D:\\EcoExplores\\app\\app\\api\\media\\route.ts": {
+    "mtime": 1778504725.2299435,
+    "hash": "cdfc074ad27b22e8854af9f21d9583a3"
+  },
+  "D:\\EcoExplores\\app\\app\\api\\media\\[id]\\route.ts": {
+    "mtime": 1778504725.4897048,
+    "hash": "5074b5d99f6dea0e5773a83d01dbc9e6"
+  },
+  "D:\\EcoExplores\\app\\app\\api\\packages\\route.ts": {
+    "mtime": 1778504724.9870632,
+    "hash": "8997262b741d55b0ed6ef81cf8b99f7e"
+  },
+  "D:\\EcoExplores\\app\\app\\api\\quotes\\route.ts": {
+    "mtime": 1778514019.1495554,
+    "hash": "b3f441a814893d2c890006ecbdb13803"
+  },
+  "D:\\EcoExplores\\app\\app\\api\\quotes\\[id]\\route.ts": {
+    "mtime": 1778504724.7041745,
+    "hash": "44c6cb9e124201c1b632245e640ef142"
+  },
+  "D:\\EcoExplores\\app\\app\\api\\settings\\route.ts": {
+    "mtime": 1778504725.702047,
+    "hash": "1a7f02da1ab91bb1556ec49ae2b4abf1"
+  },
+  "D:\\EcoExplores\\app\\app\\blog\\page.tsx": {
+    "mtime": 1778501034.3857868,
+    "hash": "71db4073731e994592cf6add0a34745c"
+  },
+  "D:\\EcoExplores\\app\\app\\blog\\[slug]\\page.tsx": {
+    "mtime": 1778501034.5869114,
+    "hash": "3bda2c1fdd8a07e3d10864bfec98bd42"
+  },
+  "D:\\EcoExplores\\app\\app\\consultation\\page.tsx": {
+    "mtime": 1778500983.9369898,
+    "hash": "e751f0901e7cfd61ca3a7d35bd2e7d29"
+  },
+  "D:\\EcoExplores\\app\\app\\contact\\page.tsx": {
+    "mtime": 1778501034.049706,
+    "hash": "959669b54559c6c096badebd129877c1"
+  },
+  "D:\\EcoExplores\\app\\app\\destinations\\[slug]\\page.tsx": {
+    "mtime": 1778501033.4444,
+    "hash": "428d33a4aa33534dbd17ae5c90de3d77"
+  },
+  "D:\\EcoExplores\\app\\app\\privacy\\page.tsx": {
+    "mtime": 1778501034.21262,
+    "hash": "046643636704607b08102d271fba436f"
+  },
+  "D:\\EcoExplores\\app\\app\\quote\\page.tsx": {
+    "mtime": 1778500983.7230008,
+    "hash": "56fe80f7fbab373aba00fadfdafbf20e"
+  },
+  "D:\\EcoExplores\\app\\app\\tours\\[slug]\\page.tsx": {
+    "mtime": 1778501033.642173,
+    "hash": "f00ac9fc812ca2d47d9276562186a9ed"
+  },
+  "D:\\EcoExplores\\app\\components\\ConsultationForm.tsx": {
+    "mtime": 1778504745.4621992,
+    "hash": "ad2a5f6329d4641a48bc50068b1ac14b"
+  },
+  "D:\\EcoExplores\\app\\components\\CountdownTimer.tsx": {
+    "mtime": 1778514019.1495554,
+    "hash": "3cde18b02c214b0594f834a93648c34e"
+  },
+  "D:\\EcoExplores\\app\\components\\CounterStat.tsx": {
+    "mtime": 1778507899.0222557,
+    "hash": "4d633b50e3b03a231aa9cea12f9739f3"
+  },
+  "D:\\EcoExplores\\app\\components\\Footer.tsx": {
+    "mtime": 1778507627.6063693,
+    "hash": "33750df1eb613f4045baf5f3c07a15da"
+  },
+  "D:\\EcoExplores\\app\\components\\GallerySection.tsx": {
+    "mtime": 1778507914.8323574,
+    "hash": "58b5966c3d2c672496ce9eecc3a151ee"
+  },
+  "D:\\EcoExplores\\app\\components\\ImageFrame.tsx": {
+    "mtime": 1778507582.2619946,
+    "hash": "ae2776ef63408561650cb060c2b6d0d3"
+  },
+  "D:\\EcoExplores\\app\\components\\PackageCard.tsx": {
+    "mtime": 1778507625.580216,
+    "hash": "4857d1f6c2fe5ddc7c43ff48b2239ec6"
+  },
+  "D:\\EcoExplores\\app\\components\\PageShell.tsx": {
+    "mtime": 1778507629.6254432,
+    "hash": "54e54f2db0e12d691fbd5ff85a9321fd"
+  },
+  "D:\\EcoExplores\\app\\components\\PublicNav.tsx": {
+    "mtime": 1778507574.8120275,
+    "hash": "4e676530e8655cdf54c55051bad1207c"
+  },
+  "D:\\EcoExplores\\app\\components\\QuoteWizard.tsx": {
+    "mtime": 1778504745.2397673,
+    "hash": "86cad986120a6c6a37f6b322907477ee"
+  },
+  "D:\\EcoExplores\\app\\components\\WhatsAppFloat.tsx": {
+    "mtime": 1778507498.6225548,
+    "hash": "d84aac205936218659fe6c8177ed7172"
+  },
+  "D:\\EcoExplores\\app\\components\\admin\\AdminShell.tsx": {
+    "mtime": 1778501071.0646408,
+    "hash": "12f386c3d21f6af9a85f8cfcf370a878"
+  },
+  "D:\\EcoExplores\\app\\components\\admin\\ContactsAdmin.tsx": {
+    "mtime": 1778504779.7477117,
+    "hash": "960a071e2ea90c7bad408500fa77dd83"
+  },
+  "D:\\EcoExplores\\app\\components\\admin\\MediaAdmin.tsx": {
+    "mtime": 1778504766.334937,
+    "hash": "74adfe847a0fc0edae2a08308581210a"
+  },
+  "D:\\EcoExplores\\app\\components\\admin\\MediaLibraryPicker.tsx": {
+    "mtime": 1778504745.8801763,
+    "hash": "536d2f471d2a1a20a8134a3dd525101a"
+  },
+  "D:\\EcoExplores\\app\\components\\admin\\PackageAdmin.tsx": {
+    "mtime": 1778504766.5175745,
+    "hash": "f6cfbf333a167651c2e050a4acd04414"
+  },
+  "D:\\EcoExplores\\app\\components\\admin\\QuoteAdmin.tsx": {
+    "mtime": 1778504745.6967938,
+    "hash": "07da7d0d906c178caf8312ce846692b4"
+  },
+  "D:\\EcoExplores\\app\\components\\admin\\SettingsAdmin.tsx": {
+    "mtime": 1778504766.741602,
+    "hash": "5079b9f8f18c0c70b9d4190e0455dd41"
+  },
+  "D:\\EcoExplores\\app\\components\\admin\\WhatsappSettings.tsx": {
+    "mtime": 1778501120.5274932,
+    "hash": "eac9010ed4fce07d2eaed983f805ec06"
+  },
+  "D:\\EcoExplores\\app\\lib\\animations.ts": {
+    "mtime": 1778507496.3760996,
+    "hash": "d6b60b92451c8d72d44b6401382676f5"
+  },
+  "D:\\EcoExplores\\app\\lib\\api-client.ts": {
+    "mtime": 1778504697.549598,
+    "hash": "7d819a3ebd4c09527c73ba7b3f20f75d"
+  },
+  "D:\\EcoExplores\\app\\lib\\data.ts": {
+    "mtime": 1778501494.1048841,
+    "hash": "8755b0bb430beb231a8f355786d19c6f"
+  },
+  "D:\\EcoExplores\\app\\lib\\integrations.ts": {
+    "mtime": 1778500842.5623925,
+    "hash": "f832f586b0a298d9a0144d5dfd66db06"
+  },
+  "D:\\EcoExplores\\app\\lib\\local-store.ts": {
+    "mtime": 1778500842.467802,
+    "hash": "e73f3c509fb859c61c7888e34a4acb3e"
+  },
+  "D:\\EcoExplores\\app\\lib\\seed-data.ts": {
+    "mtime": 1778500842.3744853,
+    "hash": "9502015f7a57d004ce95cee7ca401561"
+  },
+  "D:\\EcoExplores\\app\\lib\\supabase-mappers.ts": {
+    "mtime": 1778504697.4593482,
+    "hash": "9d6000b7216e7b9f91b811e9586f40df"
+  },
+  "D:\\EcoExplores\\app\\lib\\supabase.ts": {
+    "mtime": 1778505815.9210255,
+    "hash": "d29ba09648b762b8f2f4ca237286e5e8"
+  },
+  "D:\\EcoExplores\\app\\lib\\types.ts": {
+    "mtime": 1778500842.324215,
+    "hash": "a2c31b216ad510563f2b702f27cb74cb"
+  },
+  "D:\\EcoExplores\\app\\supabase\\migrations\\202605110001_init_mvp.sql": {
+    "mtime": 1778505399.5117917,
+    "hash": "a54ee302e62d88511f11a20c650328a2"
+  },
+  "D:\\EcoExplores\\EcoExplores_FullStack_PRD_v2.1.md": {
+    "mtime": 1778497883.115313,
+    "hash": "39df0a2bf98b66874ba55efdbfeecaa4"
+  },
+  "D:\\EcoExplores\\EcoExplores_FullStack_PRD_v2.md": {
+    "mtime": 1778497875.132153,
+    "hash": "1c9c2e3d0565de796441d35dc8d4239e"
+  },
+  "D:\\EcoExplores\\app\\README.md": {
+    "mtime": 1778505486.207488,
+    "hash": "b7994618a3b7639e5f3cfca741761f7b"
+  }
+}

@@ -1,0 +1,15 @@
+[build]
+  base = "app"
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "20"
+  SECRETS_SCAN_ENABLED = "false"
+  NEXT_PUBLIC_SITE_URL = "https://ecoexplores.netlify.app"
+  NEXT_PUBLIC_SUPABASE_URL = "https://vdkxqvpwtclkgzpnmigb.supabase.co"
+  NEXT_PUBLIC_SUPABASE_ANON_KEY = "sb_publishable_Vz2r6kT5W0YFQDfPVqV0mQ_ORfl8uve"
+  SUPABASE_SERVICE_ROLE_KEY = ""
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"

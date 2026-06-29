@@ -1,0 +1,86 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - link "Eco Explores" [ref=e4] [cursor=pointer]:
+      - /url: /
+    - generic [ref=e5]: Admin MVP
+    - navigation [ref=e6]:
+      - link "Dashboard" [ref=e7] [cursor=pointer]:
+        - /url: /admin
+        - img [ref=e8]
+        - text: Dashboard
+      - link "Quotes" [ref=e10] [cursor=pointer]:
+        - /url: /admin/quotes
+        - img [ref=e11]
+        - text: Quotes
+      - link "Packages" [ref=e13] [cursor=pointer]:
+        - /url: /admin/packages
+        - img [ref=e14]
+        - text: Packages
+      - link "Media" [ref=e18] [cursor=pointer]:
+        - /url: /admin/media
+        - img [ref=e19]
+        - text: Media
+      - link "Settings" [ref=e23] [cursor=pointer]:
+        - /url: /admin/settings
+        - img [ref=e24]
+        - text: Settings
+      - link "Team" [ref=e27] [cursor=pointer]:
+        - /url: /admin/team
+        - img [ref=e28]
+        - text: Team
+      - link "Contacts" [ref=e33] [cursor=pointer]:
+        - /url: /admin/contacts
+        - img [ref=e34]
+        - text: Contacts
+  - main [ref=e36]:
+    - generic [ref=e38]:
+      - text: Owner dashboard
+      - heading "EcoExplores command centre" [level=1] [ref=e39]
+      - generic [ref=e40]:
+        - link "2 Quote requests" [ref=e41] [cursor=pointer]:
+          - /url: /admin/quotes
+          - generic [ref=e42]:
+            - img [ref=e43]
+            - img [ref=e45]
+          - generic [ref=e48]: "2"
+          - generic [ref=e49]: Quote requests
+        - link "4 Active packages" [ref=e50] [cursor=pointer]:
+          - /url: /admin/packages
+          - generic [ref=e51]:
+            - img [ref=e52]
+            - img [ref=e56]
+          - generic [ref=e59]: "4"
+          - generic [ref=e60]: Active packages
+        - link "9 Media records" [ref=e61] [cursor=pointer]:
+          - /url: /admin/media
+          - generic [ref=e62]:
+            - img [ref=e63]
+            - img [ref=e67]
+          - generic [ref=e70]: "9"
+          - generic [ref=e71]: Media records
+        - link "2 Contacts" [ref=e72] [cursor=pointer]:
+          - /url: /admin/contacts
+          - generic [ref=e73]:
+            - img [ref=e74]
+            - img [ref=e79]
+          - generic [ref=e82]: "2"
+          - generic [ref=e83]: Contacts
+      - generic [ref=e84]:
+        - generic [ref=e85]:
+          - heading "Activity feed" [level=2] [ref=e86]
+          - generic [ref=e87]:
+            - generic [ref=e88]:
+              - text: New quote from
+              - strong [ref=e89]: Rahul Sharma
+              - text: for ladakh, group of 4.
+            - generic [ref=e90]:
+              - text: New quote from
+              - strong [ref=e91]: Nisha Mehta
+              - text: for himachal, group of 2.
+        - complementary [ref=e92]:
+          - heading "Today" [level=2] [ref=e93]
+          - generic [ref=e94]:
+            - generic [ref=e95]: "1"
+            - generic [ref=e96]: New requests need response
+          - link "Open Inbox" [ref=e97] [cursor=pointer]:
+            - /url: /admin/quotes

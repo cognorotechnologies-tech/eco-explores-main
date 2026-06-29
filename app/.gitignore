@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+.env
+.env.local
+.vercel
+*.log
+
+# Development/seed scripts with potential secrets
+test-insert.js
+scripts/seed-*.js
+scripts/fix-rls.js
+scripts/import-itineraries.js
+scripts/reassign-all-images.js
